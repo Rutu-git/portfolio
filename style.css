@@ -1,0 +1,379 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Portfolio-container{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+.navlist{
+    display: flex;
+    gap: 3.5rem;
+    height: 15vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+
+}
+.navlist li{
+    list-style: none;
+}
+.navlist li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    color: #fff; 
+    position: relative;
+}
+.left-container, .right-container{
+    height:100vh;
+    display: flex;
+    align-items: center;
+}
+.left-container{
+   background: #262525;
+   width: 70%;
+   padding-left: 3rem;
+}
+.right-container{
+   background: linear-gradient(-45deg, rgb(51, 136, 103), #262525 70%);
+   width: 30%;
+}
+.icons .fa-solid,
+.icons .fa-brands{
+    color: #bbb;
+    font-size: 1.7rem;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.content{
+    margin-left: 4rem;
+}
+.content h1{
+    font-size: 4rem;
+    color: rgb(51, 136, 103);
+}
+.content h2{
+    font-size: 2rem;
+    color: #fff;
+}
+.content h3{
+    font-size: 1.5rem;
+    color: #fff;
+    max-width: 38rem;
+    margin:1.1rem 0 3rem 0;
+    line-height: 1.8rem;
+}
+.btn-container button{
+    border: .1rem solid rgb(51, 136, 103);
+    font-size: 1.1rem;
+    padding: .8rem 1.5rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    transition: .5s ease;
+}
+button:nth-child(1){
+    background: rgb(51, 136, 103);
+    color: #262525;
+}
+button:nth-child(1):hover{
+    background: transparent;
+    color: rgb(51, 136, 103);
+}
+.icons .fa-solid:hover,
+.icons .fa-brands:hover{
+    cursor: pointer;
+    background: linear-gradient(#fff, rgb(17, 51, 30));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.design .circle{
+    aspect-ratio:1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+
+
+}
+.circle:nth-child(1){
+    background: linear-gradient(90deg, transparent 50%, #262525 50%);
+    width:38rem;
+}
+.circle:nth-child(2){
+    width: 30rem;
+    background-image: url("image/profile1.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    border:.1rem solid white;
+    box-shadow:
+    0 0 4rem #fff,
+    inset 0 0 1rem #fff,
+    0 0 2rem rgb(51, 136, 103),
+    inset 0 0 2rem rgb(51, 136, 103),
+    0 0 4rem rgb(51, 136, 103),
+    inset 0 0 4rem rgb(51, 136, 103);
+}
+.navlist li a::after, .navlist .active::after{
+    content: "";
+    position: absolute;
+    background: #fff;
+    width: 100%;
+    height: .1rem;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform .5s; 
+}
+.navlist li a:hover::after, .navlist .active::after{
+    transform: scaleX(1);
+    transform-origin: bottom left; 
+}
+/* General layout for sections - hidden by default */
+.page-section {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+}
+.page-section {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    background: #262525;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+/* Only show the section that is currently targeted (clicked link) */
+#qualification:target {
+    display: flex;
+}
+
+/* Qualification section content styling */
+.qualification-content {
+    max-width: 800px;
+    text-align: center;
+}
+
+.qualification-content h1 {
+    font-size: 3rem;
+    color: rgb(51, 136, 103);
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.qualification-content ul {
+    list-style: none;
+    font-size: 1.5rem;
+    line-height: 2.5rem;
+    padding-left: 0;
+}
+
+.qualification-content ul li {
+    margin-bottom: 1rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+/* Add a custom bullet before each item */
+.qualification-content ul li::before {
+    content: "🎓";
+    position: absolute;
+    left: 0;
+    color: rgb(51, 136, 103);
+}
+.icons a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.icons a:hover i {
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+.icons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.icons a {
+    color: #bbb;
+    font-size: 1.7rem;
+    text-decoration: none;
+}
+
+.icons a:hover i {
+    cursor: pointer;
+    background: linear-gradient(#fff, rgb(17, 51, 30));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+#honours:target {
+    display: flex;
+}
+#patents:target {
+    display: flex;
+}
+
+
+.honours-content {
+    max-width: 800px;
+    text-align: center;
+}
+
+.honours-content h1 {
+    font-size: 3rem;
+    color: rgb(51, 136, 103);
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.honours-content ul {
+    list-style: none;
+    font-size: 1.5rem;
+    line-height: 2.5rem;
+    padding-left: 0;
+}
+
+.honours-content ul li {
+    margin-bottom: 2rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.honours-content ul li::before {
+    content: "🏆";
+    position: absolute;
+    left: 0;
+    color: gold;
+}
+
+.honours-content img {
+    width: 300px;
+    margin-top: 1rem;
+    border: 2px solid #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1rem rgba(255, 255, 255, 0.2);
+}
+
+.certificate-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: rgb(51, 136, 103);
+    text-decoration: underline;
+    font-size: 1rem;
+}
+
+.certificate-link:hover {
+    color: white;
+}
+/* Patents Section Styling */
+.patents-content {
+    max-width: 900px;
+    text-align: left;
+    padding: 2rem;
+    color: white;
+  }
+  
+  .patents-content h1 {
+    font-size: 3rem;
+    color: rgb(51, 136, 103);
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  
+  .patents-content ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .patents-content ul li {
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+    border-left: 3px solid rgb(51, 136, 103);
+  }
+  
+  .patents-content h2 {
+    font-size: 1.5rem;
+    color: #fff;
+  }
+  
+  .patents-content p {
+    font-size: 1rem;
+    line-height: 1.7rem;
+    color: #ccc;
+  }
+  #publications:target {
+    display: flex;
+}
+
+.publications-content {
+    max-width: 900px;
+    text-align: left;
+    padding: 2rem;
+    color: white;
+}
+
+.publications-content h1 {
+    font-size: 3rem;
+    color: rgb(51, 136, 103);
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.publications-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.publications-content ul li {
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+    border-left: 3px solid rgb(51, 136, 103);
+}
+
+.publications-content h2 {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.publications-content p {
+    font-size: 1rem;
+    line-height: 1.7rem;
+    color: #ccc;
+}
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+    margin-top: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

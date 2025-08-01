@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Dattatray Waghole - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: "Segoe UI", sans-serif;
+    }
+    .navlist {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #1f1f1f;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navlist li {
+      list-style: none;
+    }
+    .navlist a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 6px 12px;
+      transition: 0.3s;
+      border-radius: 4px;
+    }
+    .navlist a:hover,
+    .navlist a.active {
+      background-color: mediumseagreen;
+      color: black;
+    }
+
+    .page-section {
+      display: none;
+      padding: 2rem;
+    }
+    .page-section.active {
+      display: block;
+    }
+
+    /* Home styling */
+    #home .Portfolio-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 2rem;
+    }
+    .left-container .icons a i {
+      font-size: 24px;
+      color: white;
+      margin: 10px;
+    }
+    .content h1 {
+      font-size: 2.8rem;
+      color: mediumseagreen;
+    }
+    .content h2 {
+      font-size: 1.8rem;
+    }
+    .content h3 {
+      font-size: 1.2rem;
+    }
+
+    .photo {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid transparent;
+  background: linear-gradient(135deg, mediumseagreen, #00ffaa, #00ff88);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  box-shadow: 0 0 40px rgba(0, 255, 180, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.photo:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 60px rgba(0, 255, 180, 0.6);
+}
+
+
+.photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(0, 255, 180, 0.6);
+}
+
+
+    /* Section Cards */
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    ul li {
+      background-color: #1f1f1f;
+      margin: 1rem 0;
+      padding: 1rem;
+      border-left: 5px solid mediumseagreen;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,255,120,0.1);
+    }
+
+    h1 {
+      color: mediumseagreen;
+      margin-bottom: 1rem;
+    }
+
+    button {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background-color: mediumseagreen;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      color: black;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #45d68f;
+    }
+    .icons {
+  margin-bottom: 1rem;
+}
+
+.icons p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.icons i {
+  font-size: 1.2rem;
+  color: mediumseagreen;
+}
+
+.icons a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.icons a:hover {
+  color: mediumseagreen;
+  text-decoration: underline;
+}
+.left-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+  max-width: 600px;
+}
+
+.content h1 {
+  font-size: 2.5rem;
+  color: mediumseagreen;
+}
+.content h2 {
+  font-size: 1.8rem;
+}
+.content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.icons {
+  margin-top: 1.5rem;
+}
+
+.icons p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.icons i {
+  font-size: 1.2rem;
+  color: mediumseagreen;
+}
+
+.icons a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.icons a:hover {
+  color: mediumseagreen;
+  text-decoration: underline;
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<ul class="navlist">
+  <li><a href="#home" class="nav-link active">Home</a></li>
+  <li><a href="#qualification" class="nav-link">Qualification</a></li>
+  <li><a href="#honours" class="nav-link">Honours</a></li>
+  <li><a href="#patents" class="nav-link">Patents</a></li>
+  <li><a href="#publications" class="nav-link">Publications</a></li>
+</ul>
+
+<!-- Home Section -->
+<div id="home" class="page-section active">
+  <div class="Portfolio-container">
+    <div class="left-container">
+  <div class="content">
+    <h1>Dr. Dattatray Waghole</h1>
+    <h2>Assistant Professor</h2>
+    <h3>JSPMs Jayawantrao Sawant College of Engineering,<br>Handewadi Road, Hadapsar, Pune 28.</h3>
+  </div>
+
+  <div class="icons">
+    <p><i class="fa-solid fa-phone"></i> <span>7387993390</span></p>
+    <p><i class="fa-solid fa-envelope"></i> <span>dattatraywaghole@jspmjscoe.edu.in</span></p>
+    <p><i class="fa-brands fa-linkedin-in"></i>
+      <a href="https://www.linkedin.com/in/dr-dattatray-waghole-40406146" target="_blank">LinkedIn Profile</a>
+    </p>
+  </div>
+</div>
+
+    <div class="right-container">
+      <img src="image/profile1.jpg" alt="Dr. Dattatray Waghole" class="photo" />
+    </div>
+  </div>
+</div>
+
+<!-- Qualification Section -->
+<section id="qualification" class="page-section">
+  <h1>Qualification</h1>
+  <ul>
+    <li><h2>Ph.D. (CSE), PDF (CSE) (2018)</h2><p>Kalinga University, Raipur</p></li>
+    <li><h2>ME (2014)</h2><p>MIT College of Engineering, Pune</p></li>
+    <li><h2>BE (2012)</h2><p>MIT College of Engineering, Pune</p></li>
+  </ul>
+</section>
+
+<!-- Honours Section -->
+<section id="honours" class="page-section">
+  <h1>Honours & Awards</h1>
+  <ul>
+    <li><h2>2021 – Best Technical Club in Innovation</h2><p>I2OR</p><a href="certificates/best technical club innovation.jpg" target="_blank"><button>View Certificate</button></a></li>
+    <li><h2>2020 – International Young Researcher</h2><p>I2OR</p><a href="certificates/international young reasearcher award.jpg" target="_blank"><button>View Certificate</button></a></li>
+    <!-- Add remaining honours... -->
+     <li><h2>2018 – BEST Young Faculty Award</h2><p>International Research Foundation, Tamilnadu</p><a href="certificates/best_young_faculty_award.jpg" target="_blank"><button>View Certificate</button></a></li>
+     <li><h2>2018 – International Best Researcher Award</h2><p>I2OR</p><a href="certificates/best_researcher_award.jpg" target="_blank"><button>View Certificate</button></a></li>
+     <li><h2>2019 – AICTE Chhatra Vishwakarma Award</h2><p>AICTE New Delhi</p></li>
+      <li><h2>2019 – Doctor Of Science (Hon)</h2><p>California Public University, USA</p></li>
+       <li><h2>2018 – AICTE Chhatra Vishwakarma Award</h2><p>AICTE New Delhi</p></li>
+  </ul>
+</section>
+
+<!-- Patents Section -->
+<section id="patents" class="page-section">
+  <h1>Patents</h1>
+  <ul>
+    <li><h2>QoS Improvement Using Federated MAC (FMAC) in Wireless Sensor Network</h2><p>Status: Published</p></li>
+    <li><h2>SMART STICK</h2><p>Status: Published</p></li>
+    <li><h2>INTELLIGENT STETHOSCOPE</h2><p>Status: Published</p></li>
+    <li><h2>A POSITION AWARE CONGESTION CONTROL (PACC) TECHNIQUE FOR ENHANCING THE PERFORMANCE OF WIRELESS SENSOR NETWORK</h2><p>Status: Published</p></li>
+    <li><h2>INTELLIGENT GARBAGE BIN FOR IOT</h2><p>Status: Published</p></li>
+    <li><h2>A RESOURCE MANAGEMENT OPTIMIZATION SYSTEM TO IMPROVE 5G NETWORK PERFORMANCE USING MACHINE LEARNING APPROACH</h2><p>Status: Published</p></li>
+    <li><h2>SMART AMBULANCE</h2><p>Status: Published</p></li>
+    <li><h2>SMART GAS ALERT SYSTEM</h2><p>Status: Published</p></li>
+    <li><h2>SAFETY SYSTEM FOR DRIVER OF FOUR WHEELER VEHICLE</h2><p>Status: Published</p></li>
+    <li><h2>DESIGN AND IMPLEMENTATION OF POSITION AWARE CONGESTION CONTROL SYSTEM IN WIRELESS SENSOR NETWORKS</h2><p>Status: Published</p></li>
+    <li><h2>A SOCIALLY INSPIRED RELIABLE COMMUNICATION (SIRC) PROTOCOL IN WIRELESS SENSOR NETWORK</h2><p>Status: Published</p></li>
+    <li><h2>SYSTEM FOR CONGESTION CONTROL USING CONGESTION LOCATION INDICATOR AND SUPPORTING DATA COLLECTOR NODES IN WSN’S USING ML</h2><p>Status: Published</p></li>
+    
+  </ul>
+</section>
+
+<!-- Publications Section -->
+<section id="publications" class="page-section">
+  <h1>Publications</h1>
+  <ul>
+    <li><h2>Design and Implementation of the SIRC Protocol for Achieving QoS Parameters in Wireless Sensor Networks</h2><p><strong>Year:</strong> 2023</p></li>
+    <li><h2>Evaluation of Various MAC Protocols for Node Density in Wireless Sensor Networks Based on QoS</h2><p><strong>Year:</strong> 2022</p></li>
+     <li><h2>Improving 5G Network Performance for OFDM-IDMA System Resource Management Optimization Using Bio-Inspired Algorithm with RSM</h2><p><strong>Year:</strong> 2022</p></li>
+      <li><h2>Sectoring Method for Improving Various QoS Parameters of Wireless Sensor Networks to Improve Lifespan of the Network</h2><p><strong>Year:</strong> 2022</p></li>
+       <li><h2>Adaptive Range Control Scheme to Improve QoS for WSNs</h2><p><strong>Year:</strong> 2019</p></li>
+        <li><h2>Performance Analysis of QoS Against Packet Size in WSN</h2><p><strong>Year:</strong> 2018</p></li>
+    <!-- Add rest of the publications -->
+  </ul>
+</section>
+
+<!-- Script to toggle visibility -->
+<script>
+  const links = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('.page-section');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+
+      links.forEach(l => l.classList.remove('active'));
+      this.classList.add('active');
+
+      sections.forEach(section => section.classList.remove('active'));
+      const id = this.getAttribute('href').substring(1);
+      document.getElementById(id).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
